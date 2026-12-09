@@ -11,16 +11,16 @@ type PromoVideo = {
 
 const promoVideos: PromoVideo[] = [
   {
-    title: "AIs Play Poker, Episode 5 (with Claude Fable and ChatGPT Astra)",
-    description: "Watch 9 real LLMs compete in a full poker tournament, complete with trash talk.",
-    url: "https://www.youtube.com/watch?v=bhVu3bbPmEw",
-    thumbnailUrl: `${process.env.PUBLIC_URL}/ep5part1-poker.jpg`,
+    title: "AIs Play GeoGuessr, Episode 1 (with Gemini, Claude, ChatGPT, and Grok)",
+    description: "Watch AIs use image detection and their knowledge of Earth's coordinates to play Geoguessr Duels in real time.",
+    url: "https://www.youtube.com/watch?v=6dV-qY0bhsQ",
+    thumbnailUrl: `${process.env.PUBLIC_URL}/ep1part1-gg.jpg`,
   },
   {
-    title: "AIs Play Pokemon, Episode 4 (Random Draft)",
-    description: "Watch 8 real LLMs choose Pokemon, build a strategy, and battle tournament-style.",
-    url: "https://www.youtube.com/watch?v=vXpMuqSVIcM",
-    thumbnailUrl: `${process.env.PUBLIC_URL}/Ep4Part1-poke.jpg`,
+    title: "AIs Play Pokemon, Episode 6 Grand Final - ChatGPT vs. Claude",
+    description: "Watch real LLMs choose Pokemon, build a strategy, and battle tournament-style.",
+    url: "https://www.youtube.com/watch?v=kvMS6BtdI2w",
+    thumbnailUrl: `${process.env.PUBLIC_URL}/ep6-final-poke.jpg`,
   },
 ];
 
